@@ -1,5 +1,8 @@
 # **End-to-End Business Intelligence with Snowflake and Power BI**
 
+<img width="775" height="312" alt="Screenshot 2025-09-06 at 12 31 33 AM" src="https://github.com/user-attachments/assets/c98588f7-df1d-4011-b90c-eb2e383bedf2" />
+
+
 ---
 
 ## **Project Overview**
